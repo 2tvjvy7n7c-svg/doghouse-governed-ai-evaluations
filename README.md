@@ -1,3 +1,13 @@
+> **Supersession notice — 2026-09-09**
+>
+> This repository preserves the original governed-AI evaluation prospectus and its historical record. Active evaluation planning and publication are being consolidated into [Responsibility Infrastructure's evaluation section](https://github.com/DouglasPGalullo/responsibility-infrastructure/blob/main/research/evaluations/original-performance-takehome-plan.md).
+>
+> **Plan status: PLANNED / DEFERRED.** The proposed benchmark is not retired, has no completed results here, and is not authorized for execution by this migration. It is separate from the historical validation campaigns recorded in the research ledger.
+>
+> The successor is available at the linked location; this repository has not been archived. The original README follows unchanged, including the historical MassChallenge assertion, which is not a newly verified current credential. [Original source commit](https://github.com/DouglasPGalullo/doghouse-governed-ai-evaluations/commit/c947cb4fbd87f073ce356594d0398d7a42b734d3).
+
+---
+
 # Doghouse Governed AI Evaluations
 
 Public protocols, threat models, metrics, and results for governed AI execution evaluations conducted through Doghouse.
